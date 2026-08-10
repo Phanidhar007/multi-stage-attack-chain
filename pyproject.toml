@@ -1,5 +1,5 @@
-> minimal deps for the Vercel serverless runtime (uv installs only these,
-> so the heavy torch/streamlit requirements.txt stays out of the bundle).
+# minimal deps for the Vercel serverless runtime (uv installs only these,
+# so the heavy torch/streamlit requirements.txt stays out of the bundle).
 [project]
 name = "multi-stage-attack-chain"
 version = "0.1.0"
