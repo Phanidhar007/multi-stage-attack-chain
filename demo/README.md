@@ -1,7 +1,6 @@
 # Local Demo - Kill-Chain Correlator (AI Shield theme)
 
-A **local-only** Streamlit app (heavy deps cannot run on serverless) that
-visualizes multi-stage attack chain detection.
+A **live results dashboard** is deployed at https://multi-stage-attack-chain.vercel.app (real metrics + figures, AI Shield theme). This Streamlit app is the full local version — it visualizes multi-stage attack chain detection.
 
 ## Run
 
@@ -50,3 +49,8 @@ streamlit run demo/app.py
 The demo replicates the AI Shield dark theme (near-black `#030303` background,
 emerald `#10b981` accent, Space Grotesk / Plus Jakarta Sans fonts, monospace
 uppercase labels, stat cards, badges, dark charts).
+
+
+## 🌐 Live demo
+
+https://multi-stage-attack-chain.vercel.app — real metrics + figures dashboard (AI Shield theme).

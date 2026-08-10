@@ -28,3 +28,5 @@ Thumbs.db
 .streamlit/secrets.toml
 
 # Keep results/figures committed (they are part of the repo's evidence).
+
+.vercel
