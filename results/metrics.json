@@ -1,0 +1,318 @@
+{
+  "generated": "2026-08-08T14:19:02.428960",
+  "seed": 42,
+  "config": {
+    "seed": 42,
+    "n_entities": 30,
+    "windows_per_entity": 6,
+    "window_size": 14.0,
+    "n_campaign": 13,
+    "n_partial": 7,
+    "n_noisy": 4,
+    "stage_noise": 0.15
+  },
+  "summary": {
+    "n_events": 619,
+    "n_windows": 180,
+    "n_train": 126,
+    "n_test": 54,
+    "n_positive_windows": 58,
+    "positive_frac": 0.32222222222222224,
+    "n_chains": 93,
+    "model_rf": {
+      "threshold": 0.568,
+      "precision": 0.7692307692307693,
+      "recall": 0.7142857142857143,
+      "f1": 0.7407407407407407,
+      "average_precision": 0.8252436289200995,
+      "roc_auc": 0.9125
+    },
+    "model_gb": {
+      "threshold": 0.568,
+      "precision": 0.6923076923076923,
+      "recall": 0.6428571428571429,
+      "f1": 0.6666666666666666,
+      "average_precision": 0.8386167190890694,
+      "roc_auc": 0.9053571428571427
+    },
+    "chain_threshold": 0.568,
+    "example_alerts": [
+      {
+        "alert_id": 1,
+        "entity": "user-03",
+        "ip": "10.0.1.4",
+        "window_idx": 0,
+        "t0": 0.0,
+        "t1": 14.0,
+        "confidence": 0.992,
+        "stages_found": [
+          "exfil",
+          "lateral",
+          "recon"
+        ],
+        "chain_order": true,
+        "graph_peers": 2,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:00+00:00",
+        "t1_iso": "2026-01-01T00:00:14+00:00"
+      },
+      {
+        "alert_id": 2,
+        "entity": "user-03",
+        "ip": "10.0.1.4",
+        "window_idx": 2,
+        "t0": 28.0,
+        "t1": 42.0,
+        "confidence": 0.88,
+        "stages_found": [
+          "exfil",
+          "lateral",
+          "recon"
+        ],
+        "chain_order": true,
+        "graph_peers": 1,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:28+00:00",
+        "t1_iso": "2026-01-01T00:00:42+00:00"
+      },
+      {
+        "alert_id": 3,
+        "entity": "user-03",
+        "ip": "10.0.1.4",
+        "window_idx": 4,
+        "t0": 56.0,
+        "t1": 70.0,
+        "confidence": 0.816,
+        "stages_found": [
+          "exfil",
+          "lateral",
+          "recon"
+        ],
+        "chain_order": true,
+        "graph_peers": 1,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:56+00:00",
+        "t1_iso": "2026-01-01T00:01:10+00:00"
+      },
+      {
+        "alert_id": 4,
+        "entity": "user-03",
+        "ip": "10.0.1.4",
+        "window_idx": 5,
+        "t0": 70.0,
+        "t1": 84.0,
+        "confidence": 0.7622,
+        "stages_found": [
+          "exfil",
+          "recon"
+        ],
+        "chain_order": false,
+        "graph_peers": 1,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:01:10+00:00",
+        "t1_iso": "2026-01-01T00:01:24+00:00"
+      },
+      {
+        "alert_id": 5,
+        "entity": "user-07",
+        "ip": "10.0.1.8",
+        "window_idx": 0,
+        "t0": 0.0,
+        "t1": 14.0,
+        "confidence": 0.7,
+        "stages_found": [
+          "exfil",
+          "lateral",
+          "recon"
+        ],
+        "chain_order": true,
+        "graph_peers": 1,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:00+00:00",
+        "t1_iso": "2026-01-01T00:00:14+00:00"
+      },
+      {
+        "alert_id": 6,
+        "entity": "user-07",
+        "ip": "10.0.1.8",
+        "window_idx": 4,
+        "t0": 56.0,
+        "t1": 70.0,
+        "confidence": 0.932,
+        "stages_found": [
+          "exfil",
+          "lateral",
+          "recon"
+        ],
+        "chain_order": true,
+        "graph_peers": 0,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:56+00:00",
+        "t1_iso": "2026-01-01T00:01:10+00:00"
+      },
+      {
+        "alert_id": 7,
+        "entity": "user-07",
+        "ip": "10.0.1.8",
+        "window_idx": 5,
+        "t0": 70.0,
+        "t1": 84.0,
+        "confidence": 0.984,
+        "stages_found": [
+          "exfil",
+          "lateral",
+          "recon"
+        ],
+        "chain_order": true,
+        "graph_peers": 0,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:01:10+00:00",
+        "t1_iso": "2026-01-01T00:01:24+00:00"
+      },
+      {
+        "alert_id": 8,
+        "entity": "user-10",
+        "ip": "10.0.1.11",
+        "window_idx": 4,
+        "t0": 56.0,
+        "t1": 70.0,
+        "confidence": 0.568,
+        "stages_found": [
+          "exfil",
+          "lateral"
+        ],
+        "chain_order": false,
+        "graph_peers": 1,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:56+00:00",
+        "t1_iso": "2026-01-01T00:01:10+00:00"
+      },
+      {
+        "alert_id": 9,
+        "entity": "user-15",
+        "ip": "10.0.1.16",
+        "window_idx": 1,
+        "t0": 14.0,
+        "t1": 28.0,
+        "confidence": 0.916,
+        "stages_found": [
+          "exfil",
+          "lateral",
+          "recon"
+        ],
+        "chain_order": true,
+        "graph_peers": 1,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:14+00:00",
+        "t1_iso": "2026-01-01T00:00:28+00:00"
+      },
+      {
+        "alert_id": 10,
+        "entity": "user-18",
+        "ip": "10.0.1.19",
+        "window_idx": 2,
+        "t0": 28.0,
+        "t1": 42.0,
+        "confidence": 0.976,
+        "stages_found": [
+          "exfil",
+          "lateral",
+          "recon"
+        ],
+        "chain_order": true,
+        "graph_peers": 2,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:28+00:00",
+        "t1_iso": "2026-01-01T00:00:42+00:00"
+      },
+      {
+        "alert_id": 11,
+        "entity": "user-19",
+        "ip": "10.0.1.20",
+        "window_idx": 0,
+        "t0": 0.0,
+        "t1": 14.0,
+        "confidence": 0.6788,
+        "stages_found": [
+          "exfil",
+          "recon"
+        ],
+        "chain_order": false,
+        "graph_peers": 1,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:00+00:00",
+        "t1_iso": "2026-01-01T00:00:14+00:00"
+      },
+      {
+        "alert_id": 12,
+        "entity": "user-19",
+        "ip": "10.0.1.20",
+        "window_idx": 2,
+        "t0": 28.0,
+        "t1": 42.0,
+        "confidence": 0.7899,
+        "stages_found": [
+          "exfil",
+          "recon"
+        ],
+        "chain_order": false,
+        "graph_peers": 1,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:28+00:00",
+        "t1_iso": "2026-01-01T00:00:42+00:00"
+      },
+      {
+        "alert_id": 13,
+        "entity": "user-19",
+        "ip": "10.0.1.20",
+        "window_idx": 3,
+        "t0": 42.0,
+        "t1": 56.0,
+        "confidence": 0.672,
+        "stages_found": [
+          "exfil",
+          "lateral"
+        ],
+        "chain_order": false,
+        "graph_peers": 2,
+        "source": "chain-detector",
+        "t0_iso": "2026-01-01T00:00:42+00:00",
+        "t1_iso": "2026-01-01T00:00:56+00:00"
+      }
+    ],
+    "model_lstm": {
+      "threshold": 0.5057110786437988,
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1": 0.8333333333333334,
+      "average_precision": 0.9089660339660339,
+      "roc_auc": 0.9517857142857142
+    }
+  },
+  "comparison": {
+    "chain": {
+      "precision": 0.7692307692307693,
+      "recall": 0.7142857142857143,
+      "f1": 0.7407407407407407
+    },
+    "naive": {
+      "precision": 0.4827586206896552,
+      "recall": 1.0,
+      "f1": 0.6511627906976745
+    },
+    "chain_fp_windows": 3,
+    "naive_fp_windows": 15,
+    "chain_tp_windows": 10,
+    "naive_tp_windows": 14,
+    "naive_alert_count": 48,
+    "chain_alert_count": 13,
+    "naive_fp_events": 6,
+    "fp_reduction": 0.8,
+    "alert_volume_reduction": 0.7291666666666667
+  },
+  "chain_threshold": 0.568,
+  "naive_thresholds": {
+    "insider": 0.75,
+    "anomaly": 0.8
+  }
+}
